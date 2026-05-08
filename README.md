@@ -106,9 +106,9 @@ Tenho experiência prática em:
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=donatowr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DonDFIR&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=donatowr&layout=compact&langs_count=7&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DonDFIR&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
