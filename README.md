@@ -1,131 +1,241 @@
-<div align="center">
+<h1 align="center">Hi 👋 I'm Wellington Donato</h1>
 
-# 👋 Hey, I'm Wellington Donato
+<h3 align="center">
+Cybersecurity Analyst • DFIR • Incident Response • Threat Hunting • SOC Engineering
+</h3>
 
-### 🛡️ Cybersecurity Analyst | Incident Response | SOC Engineering | Infrastructure
+<p align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Incident+Response+%26+Threat+Investigation;SOC+Engineering+%26+Security+Automation;Infrastructure+%26+Network+Security;DFIR+Labs+%26+Traffic+Analysis;Always+learning.+Always+building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&center=true&vCenter=true&width=900&lines=Cybersecurity+Analyst;Digital+Forensics+(DFIR);Incident+Response;Threat+Hunting;SOC+Engineering;Infrastructure+%26+Cloud+Security;Always+Building.+Always+Learning." />
 
-</div>
-
----
-
-# 🚀 About Me
-
-Analista de Cibersegurança com forte atuação em infraestrutura, redes, monitoramento de segurança e resposta a incidentes.
-
-Atualmente focado em:
-
-* 🔥 Incident Response (IR)
-* 🧠 DFIR & Threat Hunting
-* 🌐 Network Traffic Analysis
-* ⚡ Security Automation
-* 🛡️ SOC Engineering
-* ☁️ Infrastructure & Cloud Security
-
-Tenho experiência prática em:
-
-* investigação de alertas
-* análise de tráfego de rede
-* validação de IOC
-* hardening
-* segmentação de rede
-* correlação de eventos
-* ambientes corporativos Microsoft 365
+</p>
 
 ---
 
-# 🧪 Current Projects & Labs
+# 🛡️ About Me
 
-* 🔎 Building a low-cost SOC with log correlation and observability
-* ⚙️ Security automation using n8n + APIs
-* 🖥️ Proxmox cluster & isolated DFIR sandbox
-* 🧬 Malware traffic analysis labs
-* 📡 Firewall visibility & threat correlation
-* 🛡️ Network segmentation & security improvements
+Cybersecurity Analyst passionate about **Incident Response**, **Digital Forensics (DFIR)**, **Threat Hunting**, **SOC Engineering** and **Infrastructure Security**.
 
----
+My goal is simple:
 
-# 🛠️ Technologies & Tools
+> **Build. Investigate. Document. Share.**
 
-## 🔐 Security Stack
-
-![Bitdefender](https://img.shields.io/badge/Bitdefender-ED1C24?style=for-the-badge\&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge\&logo=wazuh\&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge\&logo=virustotal\&logoColor=white)
+Everything you'll find in this GitHub is based on practical experience, home labs, enterprise environments, documentation and continuous learning.
 
 ---
 
-## 🌐 Network & Infrastructure
+# 🚀 Featured Projects
 
-![Ubiquiti](https://img.shields.io/badge/Ubiquiti-0559C9?style=for-the-badge\&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge\&logo=proxmox\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-
----
-
-## ☁️ Cloud & Identity
-
-![Microsoft](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge\&logo=microsoft\&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)
+| Project | Description |
+|----------|-------------|
+| 🛡️ Blue Team Case Studies | Complete DFIR investigations documented from CyberDefenders, HTB and other Blue Team platforms. |
+| 📚 SOC Playbooks & Knowledge Base | Detection ideas, Incident Response playbooks and Blue Team documentation. |
+| ⚡ Blue Team Operator QRef | Operational knowledge base for Wireshark, Sentinel, Sigma, Wazuh, Suricata and many other tools. |
+| ☁️ Azure Enterprise Lab | Enterprise Azure administration, identity, networking and security. |
+| 🖥️ Proxmox Enterprise Lab | Infrastructure, virtualization, monitoring and security laboratory. |
 
 ---
 
-## ⚙️ Automation & Development
+# 💻 Core Technologies
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge\&logo=powershell\&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+## 🛡️ Security
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=linux,bash,powershell,python,docker"/>
+
+</p>
+
+- Microsoft Sentinel
+- Microsoft Defender XDR
+- Bitdefender GravityZone
+- Wireshark
+- Wazuh
+- Sigma
+- Suricata
+- Sysmon
+- Velociraptor
+- YARA
+
+---
+
+## ☁️ Cloud
+
+- Microsoft Azure
+- Microsoft Entra ID
+- Microsoft Intune
+- Azure Monitor
+- Azure Networking
+- Azure Backup
+- Azure RBAC
+- Microsoft 365
+
+---
+
+## 🏗️ Infrastructure
+
+- Windows Server
+- Linux
+- Docker
+- Proxmox VE
+- Hyper-V
+- VMware
+- Active Directory
+- DNS
+- DHCP
+- UniFi
+
+---
+
+## ⚙️ Automation
+
+- Python
+- PowerShell
+- Bash
+- Git
+- GitHub
+- VS Code
+- n8n
 
 ---
 
 # 🏆 Certifications
 
-* 🥇 ISC2 — Certified in Cybersecurity (CC)
-* ☁️ Oracle Cloud Infrastructure Foundations Associate
-* 🔥 Fortinet NSE 3
-* 📡 Ubiquiti URSCA
-* 📶 Ubiquiti WiFi Specialist
+## 🛡️ Microsoft
+
+- 🥇 Microsoft Certified: Security, Compliance & Identity Fundamentals (SC-900)
+- Microsoft Azure Administrator Learning Path
+- Microsoft Sentinel
+- Microsoft Defender XDR
+- Azure Monitor
+- Azure Networking
+- Microsoft Entra ID
+- Azure RBAC
+- Microsoft Intune
+- Windows Server
+- Active Directory
 
 ---
 
-# 🎓 Education & Training
+## 🌐 Cisco Networking Academy
 
-* 🎓 Cybersecurity Degree — Anhanguera (Expected 2028)
-* 🛡️ Cisco Networking Academy
-* 🧠 Hackers do Bem — Incident Response & Digital Forensics
-
----
-
-# 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=DonDFIR&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DonDFIR&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+- 🥇 CyberOps Associate
+- Network Technician Career Path
+- CCNA Introduction to Networks
+- CCNA Switching, Routing and Wireless Essentials
+- Network Security
+- Network Defense
+- Endpoint Security
+- Network Support and Security
+- Networking Basics
+- Network Addressing and Basic Troubleshooting
+- Introduction to Cybersecurity
 
 ---
 
-# 🌎 Connect With Me
+## 🔥 Fortinet
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wellington_Donato-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/donatosecurity)
-
-</div>
+- Fortinet Certified Associate Cybersecurity
+- Fortinet NSE 3 Certified
+- Fortinet NSE 2 Certified
+- Fortinet NSE 1 Certified
+- FortiGate 7.6 Operator
+- Technical Introduction to Cybersecurity
+- Introduction to Threat Landscape
 
 ---
 
-<div align="center">
+## 🛡️ Bitdefender
 
-### ⚡ Building. Learning. Investigating. Evolving.
+- GravityZone Business Security
+- GravityZone Business Security Enterprise
+- GravityZone Ransomware Experience
 
-</div>
+---
+
+## 📡 Ubiquiti
+
+- Ubiquiti Routing, Switching & Cybersecurity Administrator (URSCA)
+- Ubiquiti WiFi Specialist
+
+---
+
+## ☁️ Oracle
+
+- Oracle Cloud Infrastructure Foundations Associate
+
+---
+
+## 🎓 Professional Training
+
+- Hackers do Bem — Cybersecurity Fundamentals
+- Hackers do Bem — Incident Response & Digital Forensics
+- Microsoft Learn
+- Cisco Networking Academy
+
+---
+
+# 📚 Practice Platforms
+
+- 🛡️ CyberDefenders
+- 💀 Hack The Box
+- 🔵 BlueTeamLabs Online
+- ☁️ Microsoft Learn
+- 🌐 Cisco Networking Academy
+
+---
+
+# 🎯 Current Focus
+
+- Incident Response
+- Digital Forensics (DFIR)
+- Threat Hunting
+- Detection Engineering
+- Azure Security
+- Security Automation
+- Enterprise Infrastructure
+- Public Technical Documentation
+
+---
+
+# 📈 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🤝 Connect With Me
+
+<p>
+
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:SEUEMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+## ⚡ Build • Investigate • Document • Share
+
+*"Documentation transforms knowledge into impact."*
+
+</p>
